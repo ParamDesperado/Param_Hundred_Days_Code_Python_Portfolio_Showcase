@@ -1,24 +1,27 @@
 # 🚀 100 Days of Code: Python Portfolio
 
-### Param Sangani | B.Tech IT & Cybersecurity Honors
-**GitHub:** [ParamDesperado](https://github.com/ParamDesperado) | **LinkedIn:** [Param Sangani](https://www.linkedin.com/in/param-sangani-974b391a5?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app) | **Instagram:** [@param.js](https://www.instagram.com/param.js?igsh=MXU2YWZ6czEwMGR0YQ%3D%3D&utm_source=qr) | **Email:** param16032006@gmail.com
+## 📖 Context
+A documented journey through 80+ projects ranging from beginner Python games to deployed Flask applications, REST APIs, Automation tools, Web scraping, and Data science projects.
 
----
+This repository tracks my hands-on progress through the 100 Days of Code bootcamp from July 21, 2025, to July 4, 2026. It starts with basic foundational scripts and scales up to building, securing, and deploying multi-file applications and data workflows. The projects below are organized by complexity, with my most advanced, live-hosted applications listed at the top. 
 
-## 📖 The Journey (July 21, 2025 – July 4, 2026)
-This repository isn't just a list of files; it's a timeline of nearly a year of consistent coding and problem-solving. It tracks my complete progression through the 100 Days of Code bootcamp. 
-
-When I started on July 21, 2025, I was writing basic terminal scripts like a tip calculator and a band name generator. By the time I finished on July 4, 2026, I was building, securing, and deploying full-stack web applications, automating complex workflows, and working with data science frameworks. 
-
-I've organized this portfolio strictly by complexity. You will find my most advanced, live-hosted projects at the top. If you scroll all the way down, you'll see the very first beginner scripts where it all began.
-
-**Core Technologies Learned:** Python 3, Flask, REST APIs, Pandas, NumPy, Scikit-learn, Matplotlib, Selenium, BeautifulSoup, HTML5/CSS3/Bootstrap 4, SQL/SQLite, Tkinter, and Git.
+## 🛠️ Technologies Learned
+*   **Core:** Python 3, Object-Oriented Programming (OOP)
+*   **Backend & Web:** Flask, REST APIs, HTML5, CSS3, Bootstrap 4
+*   **Databases:** SQL, SQLite
+*   **Data Science & Analytics:** Pandas, NumPy, Scikit-learn, Matplotlib
+*   **Automation & Web Scraping:** Selenium, BeautifulSoup
+*   **GUI Development:** Tkinter
+*   **Tools & Version Control:** Git, GitHub
 
 ---
 
 ## 🟢 Live Hosted Projects
-*The culmination of this journey. These applications are fully deployed and live on the web:*
+*These applications are fully deployed and live on the web:*
 
+*   **Blog Website Deployment:** A 100 Days of Code Udemy project temporarily hosted at [paramsangani.pythonanywhere.com](http://paramsangani.pythonanywhere.com) *(accidentally set to 'mysite' instead of 'paramblog' during configuration)*. The application includes custom security to make sure you are not logged into the admin portal when the website loads up (it forces a logout upon reload).
+    *   `[Insert preview image of the website here]`
+    *   `[Insert about page picture here]`
 *   **Text to Morse Code Converter:** [day-82-text-to-morse-code-convertor.vercel.app](https://day-82-text-to-morse-code-convertor.vercel.app)
 *   **Typing Speed Test GUI:** [day-86-typing-speed-test-gui.vercel.app](https://day-86-typing-speed-test-gui.vercel.app)
 *   **Middle Earth Explorer:** [96-midddle-earth-explorer.vercel.app](https://96-midddle-earth-explorer.vercel.app)
@@ -37,11 +40,7 @@ I've organized this portfolio strictly by complexity. You will find my most adva
 ## 📂 Complete Repository Index (Advanced to Beginner)
 
 ### 🌐 Full-Stack Web Development & APIs
-*Complex, multi-file projects involving backend routing, databases, and third-party API integration.*
-
-*   **[P_71 Blog Website Deployment](https://github.com/ParamDesperado/P_71_Blog_Website_Deployment):** Built as a 100 Days of Code Udemy project. Features backend routing and custom security controls (designed to ensure users are logged out of the admin portal upon website reload). Note: The live website is temporarily hosted on [paramsangani.pythonanywhere.com](http://paramsangani.pythonanywhere.com) *(accidentally set to 'mysite' instead of 'paramblog' during configuration)*.
-    *   `[Insert preview image of the website here]`
-    *   `[Insert about page picture here]`
+*   [P_71 Blog Website Deployment](https://github.com/ParamDesperado/P_71_Blog_Website_Deployment)
 *   [LZW Simulator](https://github.com/ParamDesperado/tzw-simulator)
 *   [97 Dummy Online Site](https://github.com/ParamDesperado/97_Dummy_Online_Site)
 *   [91 PDF to Audio Tool HTTP API](https://github.com/ParamDesperado/91_PDF_to_Audio_Tool_HTTP_API)
@@ -65,8 +64,6 @@ I've organized this portfolio strictly by complexity. You will find my most adva
 *   [P_56 NamoCard Website](https://github.com/ParamDesperado/P_56_NamoCard_Website)
 
 ### 📊 Data Science, Machine Learning & Utilities
-*Data processing, statistical analysis, and GUI desktop applications.*
-
 *   [Python ML Foundation 77 78 80 81](https://github.com/ParamDesperado/Python_ML_Foundation_77_78_80_81)
 *   [Python Data Visualisation Param 73 76 79](https://github.com/ParamDesperado/Python_Data_Visualisation_Param_73_76_79)
 *   [Data Analysis Python Param 72 74 75 99 100](https://github.com/ParamDesperado/Data_Analysis_Python_Param_72_74_75_99_100)
@@ -81,8 +78,6 @@ I've organized this portfolio strictly by complexity. You will find my most adva
 *   [P_27 Miles to Km Tkinter](https://github.com/ParamDesperado/P_27_Miles_to_Km_Tkinter)
 
 ### ⚙️ Automation, Web Scraping & Productivity Bots
-*Scripts designed to navigate the web, extract data, and automate repetitive workflows.*
-
 *   [98 Organise Directory Automation Script Python](https://github.com/ParamDesperado/98_Organise_Directory_Automation_Script_Python)
 *   [93 Data Scraping NBA Stats](https://github.com/ParamDesperado/93_Data_Scraping_NBA_Stats)
 *   [P_53 Data Entry Job Automation](https://github.com/ParamDesperado/P_53_Data_Entry_Job_Automation)
@@ -103,8 +98,6 @@ I've organized this portfolio strictly by complexity. You will find my most adva
 *   [P_32 Automated Birthday Email](https://github.com/ParamDesperado/P_32_Automated_Birthday_Email)
 
 ### 🎮 Game Development (Terminal, GUI & Arcade)
-*Intermediate projects focusing on Object-Oriented Programming (OOP), state management, and logic.*
-
 *   [96 Middle Earth Explorer](https://github.com/ParamDesperado/96_Midddle_Earth_Explorer)
 *   [95 Neon Virus Purge Game](https://github.com/ParamDesperado/95_Neon_Virus_Purge_Game)
 *   [94 Dragon Dash GUI Automation Game](https://github.com/ParamDesperado/94_DragonDash_GUI_Automation_Game)
@@ -125,8 +118,6 @@ I've organized this portfolio strictly by complexity. You will find my most adva
 *   [P_3 Treasure Island Game](https://github.com/ParamDesperado/P3_Treasure_Island_Game)
 
 ### 🛠️ Python Fundamentals & Scripts
-*Where it all began. The foundational, single-file scripts focusing on loops, functions, and basic syntax.*
-
 *   [P_18 Hirst Painting](https://github.com/ParamDesperado/P_18_Hirst_Painting)
 *   [P_17 Quiz Model](https://github.com/ParamDesperado/P_17_Quiz_Model)
 *   [P_15-16 Coffee Machine OOP](https://github.com/ParamDesperado/P15-16_Coffee_Machine_OOP)
@@ -136,3 +127,12 @@ I've organized this portfolio strictly by complexity. You will find my most adva
 *   [P_5 Password Generator](https://github.com/ParamDesperado/P5_Password_Generator)
 *   [P_2 Bill Tip Calculator](https://github.com/ParamDesperado/P2_Bill_Tip_Calculator)
 *   [P_1 Band Name Generator](https://github.com/ParamDesperado/P1_Band_Name_Generator)
+
+---
+
+### 👨‍💻 Author
+**Param Sangani** | B.Tech IT & Cybersecurity Honors
+*   **GitHub:** [ParamDesperado](https://github.com/ParamDesperado)
+*   **LinkedIn:** [Param Sangani](https://www.linkedin.com/in/param-sangani-974b391a5?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
+*   **Instagram:** [@param.js](https://www.instagram.com/param.js?igsh=MXU2YWZ6czEwMGR0YQ%3D%3D&utm_source=qr)
+*   **Email:** param16032006@gmail.com
