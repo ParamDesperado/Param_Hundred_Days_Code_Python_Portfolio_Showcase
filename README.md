@@ -3,7 +3,7 @@
 ## 📖 Context
 A documented journey through 80+ projects ranging from beginner Python games to deployed Flask applications, REST APIs, Automation tools, Web scraping, and Data science projects.
 
-This repository tracks my hands-on progress through the 100 Days of Code bootcamp from July 21, 2025, to July 4, 2026. It starts with basic foundational scripts and scales up to building, securing, and deploying multi-file applications and data workflows. The projects below are organized by complexity, with my most advanced, live-hosted applications listed at the top. 
+This repository tracks my hands-on progress through the 100 Days of Code bootcamp from July 21, 2025, to July 4, 2026. It starts with basic foundational scripts and scales up to building, securing, and deploying multi-file applications and data workflows. The projects below are organized by complexity, with my advanced, live-hosted applications listed at the top. 
 
 ## 🛠️ Technologies Learned
 *   **Core:** Python 3, Object-Oriented Programming (OOP)
@@ -19,9 +19,6 @@ This repository tracks my hands-on progress through the 100 Days of Code bootcam
 ## 🟢 Live Hosted Projects
 *These applications are fully deployed and live on the web:*
 
-*   **Blog Website Deployment:** A 100 Days of Code Udemy project temporarily hosted at [paramsangani.pythonanywhere.com](http://paramsangani.pythonanywhere.com) *(accidentally set to 'mysite' instead of 'paramblog' during configuration)*. The application includes custom security to make sure you are not logged into the admin portal when the website loads up (it forces a logout upon reload).
-    *   `[Insert preview image of the website here]`
-    *   `[Insert about page picture here]`
 *   **Text to Morse Code Converter:** [day-82-text-to-morse-code-convertor.vercel.app](https://day-82-text-to-morse-code-convertor.vercel.app)
 *   **Typing Speed Test GUI:** [day-86-typing-speed-test-gui.vercel.app](https://day-86-typing-speed-test-gui.vercel.app)
 *   **Middle Earth Explorer:** [96-midddle-earth-explorer.vercel.app](https://96-midddle-earth-explorer.vercel.app)
