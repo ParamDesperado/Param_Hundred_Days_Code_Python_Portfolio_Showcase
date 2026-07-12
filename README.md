@@ -29,16 +29,13 @@ Through this intensive training, I mastered the latest tools used by tech giants
 *   **To Do App:** [day-89-to-do-app-web-development.vercel.app](https://day-89-to-do-app-web-development.vercel.app)
 *   **Image Watermarking App:** [day-85-image-watermarking-app.vercel.app](https://day-85-image-watermarking-app.vercel.app)
 *   **LZW Simulator:** [lzw-simulator.vercel.app](https://lzw-simulator.vercel.app)
-*   **Riya 20th Bday Website:** [riya-20th-bday-website.vercel.app](https://riya-20th-bday-website.vercel.app)
 
 ---
 
 ## 📂 Complete 100 Days Repository Index
 
 ### 🌐 Full-Stack Web Development & APIs
-*   **[P_71 Blog Website Deployment](https://github.com/ParamDesperado/P_71_Blog_Website_Deployment):** Built as a 100 Days of Code Udemy project. Features backend routing and custom login controls (designed to ensure users are logged out of the admin portal upon website reload). Note: The live website is temporarily hosted on [paramsangani.pythonanywhere.com](http://paramsangani.pythonanywhere.com) *(accidentally set to 'mysite' instead of 'paramblog' during configuration)*.
-    *   `[Insert preview image of the website here]`
-    *   `[Insert about page picture here]`
+*   [P_71 Blog Website Deployment](https://github.com/ParamDesperado/P_71_Blog_Website_Deployment)
 *   [P_66 Building REST API Flask](https://github.com/ParamDesperado/P_66_Building_Rest_API_Flask)
 *   [P_69 Flask Blog Final with Auth](https://github.com/ParamDesperado/P_69_Flask_Blog_Final_with_Auth)
 *   [P_68 Flask Authentication Password Hashing](https://github.com/ParamDesperado/P_68_Flask_Authentication_pass_hashing)
