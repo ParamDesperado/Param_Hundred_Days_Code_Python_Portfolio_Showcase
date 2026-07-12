@@ -34,7 +34,7 @@ This repository tracks my hands-on progress through the 100 Days of Code bootcam
 
 ---
 
-## 📂 Complete Repository Index (Advanced to Beginner)
+## 🗺️ Project Roadmap
 
 ### 🌐 Full-Stack Web Development & APIs
 *   [P_71 Blog Website Deployment](https://github.com/ParamDesperado/P_71_Blog_Website_Deployment)
